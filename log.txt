@@ -1,0 +1,24 @@
+--------------------------------------------------------------------------------
+2026-02-20, 22:34:34
+--------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\quinn\Desktop\Wii Hacks\Reggie Editor\Reggie-Next-master\Reggie-Next-master\worldmap_dialogs.py", line 531, in _on_save
+    QtWidgets.QMessageBox.Save | QtWidgets.QMessageBox.Cancel,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'QMessageBox' has no attribute 'Save'
+--------------------------------------------------------------------------------
+2026-02-20, 22:35:22
+--------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\quinn\Desktop\Wii Hacks\Reggie Editor\Reggie-Next-master\Reggie-Next-master\worldmap_dialogs.py", line 565, in _on_close
+    QtWidgets.QMessageBox.Yes | QtWidgets.QMessageBox.No,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'QMessageBox' has no attribute 'Yes'
+--------------------------------------------------------------------------------
+2026-02-20, 22:35:24
+--------------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\quinn\Desktop\Wii Hacks\Reggie Editor\Reggie-Next-master\Reggie-Next-master\worldmap_dialogs.py", line 576, in closeEvent
+    QtWidgets.QMessageBox.Yes | QtWidgets.QMessageBox.No,
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: type object 'QMessageBox' has no attribute 'Yes'

@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+
+# PyInstaller
+*.spec
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Game assets (copyrighted — do not commit)
+*.arc
+*.arc.LZ
+*.bin
+*.bin.LZ
+*.kpbin
+*.kpbin.LZ
+*.brres
+*.brres.LZ
+*.brstm
+*.brsar
+*.brfnt
+*.tpl
+*.er
+
+# Zip releases
+*.zip
+*.7z
+*.rar
+
+# Logs
+*.log
